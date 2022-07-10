@@ -3,17 +3,19 @@ For Developers with extensive HTML / Javascript / CSS background
 For building advanced web based applications
 
 ## Features
-jQuery based (Not jQuery UI, just base jQuery)
-Templating System ([Handlebars](https://handlebarsjs.com/)
-Advanced Panels/Controls for building forms and interactive controls
+* Easy to learn and use concepts, yet powerful and enterprise ready
+* Templating System ([Handlebars](https://handlebarsjs.com/)
+* Advanced Panels/Controls for building forms and interactive controls
 
 ## Basic Design Concepts
-jQuery / Semantic UI based front end
-border layout
-action
-spot
-template
-panel
-control
+* jQuery based: (simple and powerful)
+* Semantic UI (not jQuery UI): A simple and clean, MIT open source library.
+* Border Layout: Powerful layout with center, north, east, etc.
+* Action: Simply create a function, add as an action and use it anywhere without binding events.
+* Spot: An easy way to find and use a DOM / design element
+* Template: A handlebars based template can be used with an object to quickly create dynamic content.
+* Panel: JSON based UI control with built-in features for interactive control and form creation.
+* Control: A panel with built in logic.
 
 ## Application Design Concepts
+* Application: 
