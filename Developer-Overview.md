@@ -1,11 +1,13 @@
 # Action App - Developer Overview
-For Developers with extensive HTML / Javascript / CSS background
+For Developers with extensive HTML / JavaScript / CSS background
 For building advanced web based applications
 
 ## Features
+* Designed to quickly create and easily maintain web based applications and mobile applications
 * Easy to learn and use concepts, yet powerful and enterprise ready
-* Templating System using [Handlebars](https://handlebarsjs.com/)
 * Advanced Panels/Controls for building forms and interactive controls
+* Templating System using Handlebars, as mustache style templating engine.
+* Common application level controls for prompting, confirming and alerts.
 
 ## Basic Design Concepts
 * jQuery based: (simple and powerful)
