@@ -4,7 +4,7 @@ For building advanced web based applications
 
 ## Features
 * Easy to learn and use concepts, yet powerful and enterprise ready
-* Templating System ([Handlebars](https://handlebarsjs.com/)
+* Templating System using [Handlebars](https://handlebarsjs.com/)
 * Advanced Panels/Controls for building forms and interactive controls
 
 ## Basic Design Concepts
